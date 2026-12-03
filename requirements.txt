@@ -1,4 +1,4 @@
-pydantic
+pydantic>=2
 pdfplumber
 openpyxl
 rapidfuzz
