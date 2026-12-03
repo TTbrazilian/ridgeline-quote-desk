@@ -11,7 +11,7 @@
       "ridgeline_part_number": "RL134741",
       "match_method": "cross_reference",
       "confidence": 0.95,
-      "needs_review": false,
+      "needs_review": true,
       "flags": [],
       "note": "Northfield Supply NF-220418 -> RL134741"
     },
@@ -23,7 +23,7 @@
       "ridgeline_part_number": "RL179507",
       "match_method": "cross_reference",
       "confidence": 0.95,
-      "needs_review": false,
+      "needs_review": true,
       "flags": [],
       "note": "Northfield Supply NF-220420 -> RL179507"
     },
@@ -47,7 +47,7 @@
       "ridgeline_part_number": "RL118373",
       "match_method": "cross_reference",
       "confidence": 0.95,
-      "needs_review": false,
+      "needs_review": true,
       "flags": [],
       "note": "Northfield Supply NF-118203 -> RL118373"
     },
@@ -73,7 +73,7 @@
       "ridgeline_part_number": "RL107944",
       "match_method": "cross_reference",
       "confidence": 0.95,
-      "needs_review": false,
+      "needs_review": true,
       "flags": [],
       "note": "Northfield Supply NF-310077 -> RL107944"
     },
@@ -85,7 +85,7 @@
       "ridgeline_part_number": "RL149009",
       "match_method": "cross_reference",
       "confidence": 0.95,
-      "needs_review": false,
+      "needs_review": true,
       "flags": [],
       "note": "cs of 12; Northfield Supply NF-505512 -> RL149009"
     },

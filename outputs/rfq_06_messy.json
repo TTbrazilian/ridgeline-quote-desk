@@ -54,7 +54,7 @@
       "ridgeline_part_number": "RL104165",
       "match_method": "description",
       "confidence": 0.9,
-      "needs_review": false,
+      "needs_review": true,
       "flags": [],
       "note": null
     },

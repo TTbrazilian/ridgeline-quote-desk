@@ -1,7 +1,7 @@
 """Tunable pipeline settings."""
 
 # A line needs review when its confidence is below this or it carries any flag.
-THRESHOLD = 0.80
+THRESHOLD = 1.00
 
 # Description matching
 MIN_DESCRIPTION_SCORE = 60  # below this the item is treated as not carried

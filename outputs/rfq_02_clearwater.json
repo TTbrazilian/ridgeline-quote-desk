@@ -11,7 +11,7 @@
       "ridgeline_part_number": "RL178907",
       "match_method": "cross_reference",
       "confidence": 0.95,
-      "needs_review": false,
+      "needs_review": true,
       "flags": [],
       "note": "Apex Industrial APX-BB-6206ZZ -> RL178907"
     },
@@ -23,7 +23,7 @@
       "ridgeline_part_number": "RL125203",
       "match_method": "cross_reference",
       "confidence": 0.95,
-      "needs_review": false,
+      "needs_review": true,
       "flags": [],
       "note": "Apex Industrial APX-VB-B55 -> RL125203"
     },
@@ -49,7 +49,7 @@
       "ridgeline_part_number": "RL194646",
       "match_method": "description",
       "confidence": 0.83,
-      "needs_review": false,
+      "needs_review": true,
       "flags": [],
       "note": null
     },
@@ -61,7 +61,7 @@
       "ridgeline_part_number": "RL131850",
       "match_method": "cross_reference",
       "confidence": 0.95,
-      "needs_review": false,
+      "needs_review": true,
       "flags": [],
       "note": "Apex Industrial APX-GL-A4-L -> RL131850"
     },
@@ -73,7 +73,7 @@
       "ridgeline_part_number": "RL185180",
       "match_method": "cross_reference",
       "confidence": 0.95,
-      "needs_review": false,
+      "needs_review": true,
       "flags": [],
       "note": "Apex Industrial APX-BV-SS100 -> RL185180"
     }

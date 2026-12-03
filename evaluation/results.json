@@ -1,0 +1,127 @@
+{
+  "threshold": 1.0,
+  "extraction_accuracy": 1.0,
+  "match_precision": 1.0,
+  "match_recall": 1.0,
+  "additional_metrics": {
+    "evaluated_rfqs": [
+      "rfq_01_email",
+      "rfq_02_clearwater",
+      "rfq_03_tricounty"
+    ],
+    "flag_accuracy": 1.0,
+    "auto_approved_precision": 1.0,
+    "auto_approved_errors": 0,
+    "review_rate": 0.8421,
+    "expected_lines": 19,
+    "predicted_lines": 19,
+    "aligned_lines": 19,
+    "expected_with_part": 17,
+    "predicted_with_part": 17,
+    "correct_parts": 17,
+    "threshold_sweep": [
+      {
+        "threshold": 0.5,
+        "review_rate": 0.2632,
+        "auto_approved": 14,
+        "auto_approved_precision": 1.0,
+        "auto_approved_errors": 0
+      },
+      {
+        "threshold": 0.6,
+        "review_rate": 0.2632,
+        "auto_approved": 14,
+        "auto_approved_precision": 1.0,
+        "auto_approved_errors": 0
+      },
+      {
+        "threshold": 0.7,
+        "review_rate": 0.2632,
+        "auto_approved": 14,
+        "auto_approved_precision": 1.0,
+        "auto_approved_errors": 0
+      },
+      {
+        "threshold": 0.8,
+        "review_rate": 0.3158,
+        "auto_approved": 13,
+        "auto_approved_precision": 1.0,
+        "auto_approved_errors": 0
+      },
+      {
+        "threshold": 0.85,
+        "review_rate": 0.3684,
+        "auto_approved": 12,
+        "auto_approved_precision": 1.0,
+        "auto_approved_errors": 0
+      },
+      {
+        "threshold": 0.9,
+        "review_rate": 0.3684,
+        "auto_approved": 12,
+        "auto_approved_precision": 1.0,
+        "auto_approved_errors": 0
+      },
+      {
+        "threshold": 0.95,
+        "review_rate": 0.3684,
+        "auto_approved": 12,
+        "auto_approved_precision": 1.0,
+        "auto_approved_errors": 0
+      }
+    ],
+    "per_rfq": {
+      "rfq_01_email": {
+        "expected_lines": 5,
+        "predicted_lines": 5,
+        "aligned_lines": 5,
+        "expected_with_part": 4,
+        "predicted_with_part": 4,
+        "correct_parts": 4,
+        "extraction_accuracy": 1.0,
+        "match_precision": 1.0,
+        "match_recall": 1.0,
+        "flag_accuracy": 1.0,
+        "expected_flags": 1,
+        "auto_approved": 3,
+        "auto_approved_precision": 1.0,
+        "auto_approved_errors": 0,
+        "review_rate": 0.4
+      },
+      "rfq_02_clearwater": {
+        "expected_lines": 6,
+        "predicted_lines": 6,
+        "aligned_lines": 6,
+        "expected_with_part": 6,
+        "predicted_with_part": 6,
+        "correct_parts": 6,
+        "extraction_accuracy": 1.0,
+        "match_precision": 1.0,
+        "match_recall": 1.0,
+        "flag_accuracy": 1.0,
+        "expected_flags": 1,
+        "auto_approved": 0,
+        "auto_approved_precision": 0.0,
+        "auto_approved_errors": 0,
+        "review_rate": 1.0
+      },
+      "rfq_03_tricounty": {
+        "expected_lines": 8,
+        "predicted_lines": 8,
+        "aligned_lines": 8,
+        "expected_with_part": 7,
+        "predicted_with_part": 7,
+        "correct_parts": 7,
+        "extraction_accuracy": 1.0,
+        "match_precision": 1.0,
+        "match_recall": 1.0,
+        "flag_accuracy": 1.0,
+        "expected_flags": 1,
+        "auto_approved": 0,
+        "auto_approved_precision": 0.0,
+        "auto_approved_errors": 0,
+        "review_rate": 1.0
+      }
+    }
+  }
+}
