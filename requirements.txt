@@ -1,0 +1,6 @@
+pydantic
+pdfplumber
+openpyxl
+rapidfuzz
+anthropic
+python-dotenv
